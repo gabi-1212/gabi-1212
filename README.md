@@ -230,6 +230,6 @@ Tell me what you are building and I will reply within a day — a rough idea is 
 
 <br><br>
 
-<sub>Built in Palestine 🇵🇸 &nbsp;·&nbsp; Everything on this page is checkable. Nothing on it is invented.</sub>
+<sub>Built in Netherlands &nbsp;·&nbsp; Everything on this page is checkable. Nothing on it is invented.</sub>
 
 </div>
